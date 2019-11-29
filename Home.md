@@ -1,5 +1,5 @@
 ![](https://github.com/mary060196/CISC3160_Project/blob/master/The%20Toy%20Language.png?raw=true)
-# <p align="center">The Toy Language Interpreter Project</p>
+<h1 align="center">The Toy Language Interpreter Project</h1>
 ## Details
 
 **Author**: Miriam Briskman
