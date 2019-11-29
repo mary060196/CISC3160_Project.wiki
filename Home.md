@@ -1,5 +1,6 @@
 ![](https://github.com/mary060196/CISC3160_Project/blob/master/The%20Toy%20Language.png?raw=true)
 <h1 align="center">The Toy Language Interpreter Project</h1>
+
 ## Details
 
 **Author**: Miriam Briskman
@@ -71,7 +72,7 @@
     ```
     x
     ```
-    test for $17$ different syntactic errors and $1$ semantic error (uninitialized variables). 
+    test for 17 different syntactic errors and 1 semantic error (uninitialized variables). 
   - The file `test.txt` :
   
     ```
